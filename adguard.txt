@@ -3,7 +3,7 @@
 ! Homepage: https://github.com/gajebald/DNS_BLOCK
 ! Expires: 1 day
 ! Version: 2026-12-24
-! Eintraege: 72
+! Eintraege: 73
 
 ||140tracking.com^
 ||180ad.com^
@@ -71,6 +71,7 @@
 ||smilepeace1010.com^
 ||spacemagic1010.com^
 ||spacepeace1010.com^
+||thefluffyowl.com^
 ||trackclk.com^
 ||trackiing.com^
 ||videocolor1010.com^

@@ -16,6 +16,7 @@ ibl-video.site       # Werbevideos in Spielen, geladen zusammen mit mehreren Wer
 disk.akamaized.net   # Werbematerial von Kayzen
 saypromoios.akamaized.net  # Eigenwerbung von SayGames (saypromo)
 playable-events-receiver-84610642332.us-east1.run.app  # Messung spielbarer Werbung
+thefluffyowl.com     # Ausweichadresse zu lazybumblebee.com (gleiche Server), registriert 2026-09
 
 ## Schwesterdomains bekannter Werbeanbieter (gemeinsames Zertifikat mit einem Werbeserver)
 # zusammen mit serveteck.com
