@@ -1,0 +1,36 @@
+! Title: DNS_BLOCK
+! Description: Werbe- und Tracking-Domains aus Apps und Spielen
+! Homepage: https://github.com/gajebald/DNS_BLOCK
+! Expires: 1 day
+! Version: 2026-12-24
+! Eintraege: 29
+
+||adsbkz.com^
+||adsurge.com^
+||adventure.traffective.cloud^
+||bucoup.com^
+||dancefree1010.com^
+||dancesmile1010.com^
+||dancevideo1010.com^
+||dancevoice1010.com^
+||earnose1010.com^
+||earthheart1010.com^
+||earthphoto1010.com^
+||gsmads.com^
+||halvaworld1010.com^
+||heartdream1010.com^
+||irosig.io^
+||iteleserve.com^
+||lemon-grape-2024.com^
+||mango-knife-2024.com^
+||oceanpaint1010.com^
+||ogyfmts.com^
+||olive-fancy-2024.com^
+||olive-prize-2024.com^
+||openrtbx.com^
+||prize-eagle-2024.com^
+||prize-grape-2024.com^
+||prize-mango-2024.com^
+||quart-apple-2024.com^
+||quart-chase-2024.com^
+||rally-eagle-2024.com^
