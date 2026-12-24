@@ -3,13 +3,21 @@
 # Homepage: https://github.com/gajebald/DNS_BLOCK
 # Expires: 1 day
 # Version: 2026-12-24
-# Eintraege: 53
+# Eintraege: 72
 
+140tracking.com
+180ad.com
+20serves.com
 adsbkz.com
 adsurge.com
 adventure.traffective.cloud
+aff2t.com
+akmserves.com
+aper.pw
 apple-input-2024.com
+audiate.me
 banana-cheese-2024.com
+blservaudio.com
 bucoup.com
 dancefree1010.com
 dancesmile1010.com
@@ -32,9 +40,14 @@ ibl-video.site
 irosig.io
 iteleserve.com
 jolly-quart-2024.com
+kcc0.com
 knife-eagle-2024.com
 lemon-grape-2024.com
+litecdn.com
+loopme.cloud
+loopme.cool
 mango-knife-2024.com
+meetdn.com
 oceanpaint1010.com
 ogyfmts.com
 olive-fancy-2024.com
@@ -43,10 +56,13 @@ openrtbx.com
 paintdream1010.com
 photocolor1010.com
 photovoice1010.com
+plaxie.net
 playable-events-receiver-84610642332.us-east1.run.app
+ply2t.com
 prize-eagle-2024.com
 prize-grape-2024.com
 prize-mango-2024.com
+qlkclk.com
 quart-apple-2024.com
 quart-chase-2024.com
 rally-eagle-2024.com
@@ -55,6 +71,9 @@ shapesmile1010.com
 smilepeace1010.com
 spacemagic1010.com
 spacepeace1010.com
+trackclk.com
+trackiing.com
 videocolor1010.com
 videopaint1010.com
+vixvo.com
 worldvoice1010.com

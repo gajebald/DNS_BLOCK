@@ -17,6 +17,32 @@ disk.akamaized.net   # Werbematerial von Kayzen
 saypromoios.akamaized.net  # Eigenwerbung von SayGames (saypromo)
 playable-events-receiver-84610642332.us-east1.run.app  # Messung spielbarer Werbung
 
+## Schwesterdomains bekannter Werbeanbieter (gemeinsames Zertifikat mit einem Werbeserver)
+# zusammen mit serveteck.com
+140tracking.com
+180ad.com
+20serves.com
+aff2t.com
+akmserves.com
+audiate.me
+blservaudio.com
+ply2t.com
+qlkclk.com
+trackclk.com
+trackiing.com
+vixvo.com
+# LoopMe
+kcc0.com
+loopme.cloud
+loopme.cool
+# Ogury, zusammen mit ogyfmts.com
+litecdn.com
+# Appier
+aper.pw
+plaxie.net
+# zusammen mit mosspf.com
+meetdn.com
+
 ## Getarnte Werbedomains "wort-wort-2024.com" (je 10 pro Zertifikat, gleicher Betreiber: fast alle am 2024-01-21 registriert)
 apple-input-2024.com
 banana-cheese-2024.com
