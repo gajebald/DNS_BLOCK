@@ -17,7 +17,17 @@ disk.akamaized.net   # Werbematerial von Kayzen
 saypromoios.akamaized.net  # Eigenwerbung von SayGames (saypromo)
 playable-events-receiver-84610642332.us-east1.run.app  # Messung spielbarer Werbung
 
-## Getarnte Werbedomains, Gruppe "wort-wort-2024.com" (gemeinsames Zertifikat)
+## Getarnte Werbedomains "wort-wort-2024.com" (je 10 pro Zertifikat, gleicher Betreiber: fast alle am 2024-01-21 registriert)
+apple-input-2024.com
+banana-cheese-2024.com
+delta-honor-2024.com
+delta-jolly-2024.com
+delta-sugar-2024.com
+eagle-honor-2024.com
+fancy-tiger-2024.com
+grape-chase-2024.com
+jolly-quart-2024.com
+knife-eagle-2024.com
 lemon-grape-2024.com
 mango-knife-2024.com
 olive-fancy-2024.com
@@ -29,7 +39,8 @@ quart-apple-2024.com
 quart-chase-2024.com
 rally-eagle-2024.com
 
-## Getarnte Werbedomains, Gruppe "wort1010.com" (gemeinsames Zertifikat)
+## Getarnte Werbedomains "wortwort1010.com" (je 10 pro Zertifikat, gleicher Betreiber: fast alle am 2024-01-21 registriert)
+# Keine Sperre nach Muster: es gibt auch fremde Domains, die auf 1010.com enden.
 dancefree1010.com
 dancesmile1010.com
 dancevideo1010.com
@@ -40,3 +51,13 @@ earthphoto1010.com
 halvaworld1010.com
 heartdream1010.com
 oceanpaint1010.com
+paintdream1010.com
+photocolor1010.com
+photovoice1010.com
+shapesmile1010.com
+smilepeace1010.com
+spacemagic1010.com
+spacepeace1010.com
+videocolor1010.com
+videopaint1010.com
+worldvoice1010.com

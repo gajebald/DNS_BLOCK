@@ -3,26 +3,36 @@
 ! Homepage: https://github.com/gajebald/DNS_BLOCK
 ! Expires: 1 day
 ! Version: 2026-12-24
-! Eintraege: 33
+! Eintraege: 53
 
 ||adsbkz.com^
 ||adsurge.com^
 ||adventure.traffective.cloud^
+||apple-input-2024.com^
+||banana-cheese-2024.com^
 ||bucoup.com^
 ||dancefree1010.com^
 ||dancesmile1010.com^
 ||dancevideo1010.com^
 ||dancevoice1010.com^
+||delta-honor-2024.com^
+||delta-jolly-2024.com^
+||delta-sugar-2024.com^
 ||disk.akamaized.net^
+||eagle-honor-2024.com^
 ||earnose1010.com^
 ||earthheart1010.com^
 ||earthphoto1010.com^
+||fancy-tiger-2024.com^
+||grape-chase-2024.com^
 ||gsmads.com^
 ||halvaworld1010.com^
 ||heartdream1010.com^
 ||ibl-video.site^
 ||irosig.io^
 ||iteleserve.com^
+||jolly-quart-2024.com^
+||knife-eagle-2024.com^
 ||lemon-grape-2024.com^
 ||mango-knife-2024.com^
 ||oceanpaint1010.com^
@@ -30,6 +40,9 @@
 ||olive-fancy-2024.com^
 ||olive-prize-2024.com^
 ||openrtbx.com^
+||paintdream1010.com^
+||photocolor1010.com^
+||photovoice1010.com^
 ||playable-events-receiver-84610642332.us-east1.run.app^
 ||prize-eagle-2024.com^
 ||prize-grape-2024.com^
@@ -38,3 +51,10 @@
 ||quart-chase-2024.com^
 ||rally-eagle-2024.com^
 ||saypromoios.akamaized.net^
+||shapesmile1010.com^
+||smilepeace1010.com^
+||spacemagic1010.com^
+||spacepeace1010.com^
+||videocolor1010.com^
+||videopaint1010.com^
+||worldvoice1010.com^
