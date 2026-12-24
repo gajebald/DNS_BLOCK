@@ -12,6 +12,10 @@ adsurge.com          # Werbeanbieter
 adsbkz.com           # Werbeanbieter
 bucoup.com           # Werbung, Zertifikat gemeinsam mit serafinoads.com
 adventure.traffective.cloud  # Werbevermarkter Traffective
+ibl-video.site       # Werbevideos in Spielen, geladen zusammen mit mehreren Werbenetzwerken
+disk.akamaized.net   # Werbematerial von Kayzen
+saypromoios.akamaized.net  # Eigenwerbung von SayGames (saypromo)
+playable-events-receiver-84610642332.us-east1.run.app  # Messung spielbarer Werbung
 
 ## Getarnte Werbedomains, Gruppe "wort-wort-2024.com" (gemeinsames Zertifikat)
 lemon-grape-2024.com
